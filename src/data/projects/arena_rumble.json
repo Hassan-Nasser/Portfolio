@@ -1,0 +1,46 @@
+{
+  "id": "Arena Rumble",
+  "name": "Warrior Heroes: Arena Rumble",
+  "url": "https://www.youtube.com/embed/Q7ZtyuEwldE?autoplay=1",
+  "description": "A multiplayer turn-based tactical strategy card game with real-time PvP, ranked progression, and server-validated reward systems.",
+  "platforms": [
+    "Android",
+    "iOS"
+  ],
+  "tech": [
+    "Unity",
+    "Mirror",
+    "AWS",
+    "Sprite Atlasing",
+    "Server-Validated IAP"
+  ],
+  "genres": [
+    "Multiplayer",
+    "Turn-Based",
+    "Collectible Cards"
+  ],
+  "hasThumbnail": false,
+  "hasGallery": true,
+  "profile": "https://firebasestorage.googleapis.com/v0/b/hassan-portfolio-1.appspot.com/o/Arena%20Rumble.png?alt=media",
+  "galleryUrls": [
+    "https://firebasestorage.googleapis.com/v0/b/hassan-portfolio-1.appspot.com/o/Arena%20Rumble%2F1.png?alt=media",
+    "https://firebasestorage.googleapis.com/v0/b/hassan-portfolio-1.appspot.com/o/Arena%20Rumble%2F2.png?alt=media",
+    "https://firebasestorage.googleapis.com/v0/b/hassan-portfolio-1.appspot.com/o/Arena%20Rumble%2F3.png?alt=media",
+    "https://firebasestorage.googleapis.com/v0/b/hassan-portfolio-1.appspot.com/o/Arena%20Rumble%2F4.png?alt=media"
+  ],
+  "role": "Senior Game Developer",
+  "highlights": [
+    {
+      "label": "40% Sprite-Sheet Memory Reduction",
+      "text": "Overhauled dynamic sprite-sheet packing and UI asset streaming to guarantee smooth performance on low-end mobile devices."
+    },
+    {
+      "label": "Authoritative Netcode (Mirror & AWS)",
+      "text": "Architected server-authoritative PvP synchronization, turn combat state validation, and AWS server orchestration."
+    },
+    {
+      "label": "Server-Validated IAP & Progression",
+      "text": "Built hero leveling, character combat skills, secure login, in-app purchases, and server-validated loot chest drops."
+    }
+  ]
+}

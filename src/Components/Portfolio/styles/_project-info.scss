@@ -1,0 +1,267 @@
+// BOTTOM GRID: Details Split (Left: Overview & Contributions, Right: Specs & Actions)
+.project-card-bottom-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr);
+    gap: 1.5rem;
+    align-items: start;
+    width: 100%;
+    padding-top: 0.15rem;
+    box-sizing: border-box;
+
+    @media (max-width: 900px) {
+        grid-template-columns: 1fr;
+        gap: 1.25rem;
+    }
+}
+
+// ── LEFT COLUMN: Overview & Technical Contributions ─────────────────────────
+.project-details-left {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    text-align: left;
+    min-width: 0;
+
+    .spec-section-title {
+        font-family: 'Inter', sans-serif;
+        font-size: 0.68rem;
+        font-weight: 800;
+        color: #38bdf8;
+        text-transform: uppercase;
+        letter-spacing: 0.12em;
+        margin-bottom: 0.35rem;
+        display: block;
+    }
+
+    .project-desc {
+        font-family: 'Inter', sans-serif;
+        font-size: 0.88rem;
+        line-height: 1.55;
+        color: #f1f5f9;
+        margin: 0 0 0.85rem 0;
+        text-align: left;
+    }
+
+    /* Technical Contributions */
+    .project-highlights-container {
+        width: 100%;
+        margin: 0;
+        text-align: left;
+        background: transparent;
+        border: none;
+        border-radius: 0;
+        padding: 0;
+
+        .highlights-title {
+            font-family: 'Inter', sans-serif;
+            font-size: 0.68rem;
+            font-weight: 800;
+            color: #38bdf8;
+            text-transform: uppercase;
+            letter-spacing: 0.12em;
+            margin-bottom: 0.45rem;
+            display: flex;
+            align-items: center;
+        }
+
+        .highlights-list {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            gap: 0.48rem;
+
+            .highlight-item {
+                font-family: 'Inter', sans-serif;
+                font-size: 0.84rem;
+                line-height: 1.5;
+                color: #cbd5e1;
+                display: flex;
+                align-items: flex-start;
+                gap: 0.65rem;
+
+                .highlight-body {
+                    flex: 1;
+                    min-width: 0;
+                }
+
+                .highlight-lead {
+                    color: #ffffff;
+                    font-weight: 700;
+                    letter-spacing: -0.005em;
+                }
+
+                &::before {
+                    content: '';
+                    display: inline-block;
+                    width: 5px;
+                    height: 5px;
+                    border: 1.5px solid #38bdf8;
+                    background: transparent;
+                    transform: rotate(45deg);
+                    margin-top: 0.36rem;
+                    flex-shrink: 0;
+                    box-shadow: 0 0 6px rgba(56, 189, 248, 0.4);
+                    transition: all 0.25s ease;
+                }
+
+                &:hover::before {
+                    background: #38bdf8;
+                    box-shadow: 0 0 10px rgba(56, 189, 248, 0.85);
+                    transform: rotate(45deg) scale(1.15);
+                }
+            }
+        }
+    }
+}
+
+// ── RIGHT COLUMN: Platforms, Tech Tags & Stacked Actions ─────────────────────
+.project-details-right {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    text-align: left;
+    min-width: 0;
+    gap: 0.85rem;
+
+    .spec-group {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+
+        .spec-label {
+            font-family: 'Inter', sans-serif;
+            font-size: 0.68rem;
+            font-weight: 800;
+            color: #94a3b8;
+            text-transform: uppercase;
+            letter-spacing: 0.12em;
+            margin-bottom: 0.35rem;
+            display: block;
+        }
+
+        .spec-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.4rem;
+        }
+    }
+
+    .project-tag-badge {
+        font-family: 'JetBrains Mono', monospace;
+        font-size: 0.68rem;
+        font-weight: 700;
+        letter-spacing: 0.04em;
+        color: #e0f2fe;
+        background: rgba(56, 189, 248, 0.14);
+        border: 1px solid rgba(56, 189, 248, 0.35);
+        border-radius: 0;
+        clip-path: polygon(0 0, 100% 0, 100% calc(100% - 5px), calc(100% - 5px) 100%, 0 100%);
+        padding: 0.22rem 0.55rem;
+        transition: color 0.2s ease, border-color 0.2s ease, background 0.2s ease;
+
+        &:hover {
+            color: #ffffff;
+            border-color: rgba(56, 189, 248, 0.75);
+            background: rgba(56, 189, 248, 0.25);
+        }
+
+        &.platform-badge {
+            color: #38bdf8;
+            background: rgba(56, 189, 248, 0.18);
+            border-color: rgba(56, 189, 248, 0.55);
+        }
+
+        &.tech-badge {
+            color: #f1f5f9;
+            background: rgba(56, 189, 248, 0.12);
+            border-color: rgba(56, 189, 248, 0.34);
+        }
+
+        &.genre-badge {
+            color: #94a3b8;
+            background: rgba(148, 163, 184, 0.08);
+            border-color: rgba(148, 163, 184, 0.24);
+        }
+    }
+
+    .project-actions-stacked {
+        display: flex;
+        flex-direction: column;
+        gap: 0.45rem;
+        width: 100%;
+        margin-top: 0.2rem;
+
+        .btn-glass-action {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+            width: 100%;
+            padding: 0.7rem 1.25rem;
+            font-family: 'Inter', sans-serif;
+            font-size: 0.82rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            color: #ffffff;
+            background: linear-gradient(165deg,
+                    rgba(255, 255, 255, 0.14) 0%,
+                    rgba(255, 255, 255, 0.04) 100%);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 8px;
+            text-decoration: none;
+            position: relative;
+            z-index: 1;
+            box-shadow:
+                0 4px 20px rgba(0, 0, 0, 0.2),
+                inset 0 1px 0 rgba(255, 255, 255, 0.25);
+            transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), background 0.4s ease, border-color 0.4s ease, color 0.4s ease;
+            cursor: pointer;
+
+            @media (hover: hover) and (pointer: fine) {
+                &::after {
+                    content: '';
+                    position: absolute;
+                    inset: 0;
+                    border-radius: inherit;
+                    box-shadow:
+                        0 8px 30px rgba(56, 189, 248, 0.25),
+                        inset 0 1px 0 rgba(255, 255, 255, 0.4);
+                    opacity: 0;
+                    transition: opacity 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+                    z-index: -1;
+                }
+
+                &:hover {
+                    color: #ffffff;
+                    background: linear-gradient(165deg,
+                            rgba(255, 255, 255, 0.22) 0%,
+                            rgba(255, 255, 255, 0.08) 100%);
+                    border-color: rgba(56, 189, 248, 0.45);
+                    transform: translateY(-2px);
+
+                    &::after {
+                        opacity: 1;
+                    }
+
+                    .action-icon {
+                        transform: translate(1px, -1px);
+                    }
+                }
+            }
+
+            .action-icon {
+                transition: transform 0.3s ease;
+            }
+
+            @media (max-width: 768px) {
+                transition: none !important;
+                box-shadow: none !important;
+                transform: none !important;
+            }
+        }
+    }
+}

@@ -1,0 +1,112 @@
+// Portfolio Layout (1-Page High-Impact Stage)
+.portfolio-section {
+    background: transparent;
+    padding: 0;
+    position: relative;
+    border: none;
+    z-index: 1;
+}
+
+.projects-section-title {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.75rem;
+    font-weight: 900;
+    letter-spacing: 0.08em;
+    color: #ffffff;
+    text-shadow: 0 2px 16px rgba(56, 189, 248, 0.25);
+    margin: 0;
+
+    @media (max-width: 1380px) and (min-width: 1140px) {
+        font-size: 1.3rem;
+        letter-spacing: 0.05em;
+    }
+
+    @media (max-width: 575px) {
+        font-size: 1.25rem;
+    }
+}
+
+.title-glow-bar {
+    width: 64px;
+    height: 3px;
+    background: linear-gradient(90deg, #38bdf8, #ff3d3d);
+    border-radius: 0;
+    box-shadow: 0 0 12px rgba(56, 189, 248, 0.45);
+}
+
+.projects-list-container {
+    display: flex;
+    flex-direction: column;
+    gap: 1.85rem;
+    margin-top: 1.5rem;
+}
+
+// Bottom "See More Projects" CTA Section
+.see-more-section {
+    width: 100%;
+    padding: 1.5rem 0 1rem 0;
+    transition: background-color 0.3s ease;
+}
+
+// Bottom "See More Projects" CTA Button (Preserved Stylized Button)
+.see-more-projects-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.75rem;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    color: #ffffff;
+    background: linear-gradient(135deg,
+            rgba(255, 255, 255, 0.12) 0%,
+            rgba(59, 130, 246, 0.08) 100%);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 9999px;
+    padding: 1.1rem 2.25rem;
+    text-decoration: none;
+    cursor: pointer;
+    position: relative;
+    z-index: 1;
+    box-shadow:
+        0 4px 30px rgba(59, 130, 246, 0.15),
+        inset 0 1px 0 rgba(255, 255, 255, 0.3);
+    transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), background 0.4s ease, border-color 0.4s ease, color 0.4s ease;
+
+    @media (hover: hover) and (pointer: fine) {
+        &::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            border-radius: inherit;
+            box-shadow:
+                0 12px 40px rgba(59, 130, 246, 0.4),
+                inset 0 1px 0 rgba(255, 255, 255, 0.5);
+            opacity: 0;
+            transition: opacity 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+            z-index: -1;
+        }
+
+        &:hover {
+            color: #ffffff;
+            background: linear-gradient(135deg,
+                    rgba(255, 255, 255, 0.18) 0%,
+                    rgba(59, 130, 246, 0.18) 100%);
+            border-color: rgba(255, 255, 255, 0.35);
+            transform: translateY(-3px) scale(1.02);
+
+            &::after {
+                opacity: 1;
+            }
+
+            .btn-arrow {
+                transform: translateX(3px);
+            }
+        }
+    }
+
+    .btn-arrow {
+        transition: transform 0.3s ease;
+    }
+}

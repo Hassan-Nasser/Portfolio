@@ -1,0 +1,44 @@
+{
+  "id": "Forest Knight",
+  "name": "Forest Knight",
+  "description": "A live PvP/PvE turn-based tactical RPG (150K+ downloads) whose full technical rework reversed player decline and drove record DAU and retention through modernized netcode and mobile optimization.",
+  "googlePlay": "https://play.google.com/store/apps/details?id=com.ChronoGames.Forest.Knight&hl=en&gl=US",
+  "appStore": "https://apps.apple.com/us/app/forest-knight-turn-based-rpg/id6449786425",
+  "url": "https://www.youtube.com/embed/EmGmLHfY1v8?autoplay=1",
+  "platforms": [
+    "Android",
+    "iOS"
+  ],
+  "tech": [
+    "Unity",
+    "Mirror",
+    "PlayFab",
+    "AWS",
+    "Addressables",
+    "CI/CD"
+  ],
+  "genres": [
+    "Multiplayer",
+    "Turn-Based RPG"
+  ],
+  "hasThumbnail": false,
+  "role": "Senior Game Developer",
+  "highlights": [
+    {
+      "label": "70%+ Server Cost Reduction",
+      "text": "Rebuilt client-server architecture using Mirror, PlayFab skill-based matchmaking, and shared dedicated servers hosted on AWS."
+    },
+    {
+      "label": "83% Build Size Cut (600 MB → 100 MB)",
+      "text": "Refactored dependencies with Unity Addressables and texture atlasing while automating iOS/server builds via Unity Cloud Build and GitHub Actions."
+    },
+    {
+      "label": "Near-Zero Crash Rate (150K+ Downloads)",
+      "text": "Eliminated critical race conditions and memory leaks with Unity Profiler, dropping weekly bug and crash reports from 10+ to near zero."
+    },
+    {
+      "label": "1,000+ Event Progression Engine",
+      "text": "Engineered a designer-facing system tracking 1,000+ custom triggers for autonomous achievements and battle pass updates without code."
+    }
+  ]
+}

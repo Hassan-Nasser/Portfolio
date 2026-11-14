@@ -1,0 +1,37 @@
+{
+  "id": "A.M.R.B",
+  "name": "A.M.R.B",
+  "url": "https://www.youtube.com/embed/GOOo-1z1fAo?autoplay=1",
+  "description": "A marker-based Augmented Reality mobile app pairing interactive 3D athletic movement animations with instructional video for a Physical Education M.Sc. active-learning study.",
+  "platforms": [
+    "AR",
+    "Android",
+    "iOS"
+  ],
+  "tech": [
+    "Unity",
+    "Marker AR",
+    "3D Animation",
+    "Asset Bundles"
+  ],
+  "genres": [
+    "EdTech",
+    "Academic AR"
+  ],
+  "hasThumbnail": false,
+  "role": "Unity Developer",
+  "highlights": [
+    {
+      "label": "Marker-Based AR Image Tracking",
+      "text": "Programmed physical target recognition routines to trigger interactive 3D skeletal movement displays above study cards."
+    },
+    {
+      "label": "Curriculum Video & 3D Integration",
+      "text": "Paired 3D exercise demonstrations with synchronized instructional video playback designed for an M.Sc. Physical Education thesis."
+    },
+    {
+      "label": "Lean Mobile Asset Bundles",
+      "text": "Optimized 3D meshes and animation clips into compact mobile packages for fast local loading and responsive offline playback."
+    }
+  ]
+}

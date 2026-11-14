@@ -1,0 +1,37 @@
+{
+  "id": "Gun Flip",
+  "name": "Gun Flip",
+  "url": "https://www.youtube.com/embed/f3KLbbp8fPc?autoplay=1",
+  "description": "A pre-release 3D physics-driven arcade shooter with randomized levels, recoil locomotion, procedural ragdoll combat, and destructible environments.",
+  "platforms": [
+    "Android",
+    "iOS"
+  ],
+  "tech": [
+    "Unity",
+    "Zero-Alloc Pooling",
+    "Procedural Ragdoll",
+    "3D Physics"
+  ],
+  "genres": [
+    "Arcade",
+    "Shooter",
+    "Physics"
+  ],
+  "hasThumbnail": false,
+  "role": "Senior Unity Developer",
+  "highlights": [
+    {
+      "label": "60 FPS Target on Low-Tier Mobile",
+      "text": "Eliminated GC allocations using zero-allocation object pooling for high-density projectiles, blood FX, and destructible environments in randomized levels."
+    },
+    {
+      "label": "Recoil Locomotion Controller",
+      "text": "Engineered a custom physics controller with multi-frame torque curves, directional damping, and ground-lift compensation for crisp control."
+    },
+    {
+      "label": "Anatomical Ballistics & Ragdolls",
+      "text": "Implemented continuous collision detection, dynamic entry/exit wound decals, and bone-specific procedural ragdoll reactions."
+    }
+  ]
+}

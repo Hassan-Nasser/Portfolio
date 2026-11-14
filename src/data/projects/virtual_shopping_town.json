@@ -1,0 +1,38 @@
+{
+  "id": "Virtual Shopping Town",
+  "url": "https://www.youtube.com/embed/_8VD-rYpTPs?autoplay=1",
+  "name": "Virtual Shopping Town",
+  "description": "A multi-user VR and mobile spatial e-commerce city featuring synchronized social presence, interactive storefronts, and live REST-powered checkout.",
+  "platforms": [
+    "VR",
+    "Android",
+    "iOS"
+  ],
+  "tech": [
+    "Unity",
+    "Photon",
+    "Occlusion Culling",
+    "REST APIs",
+    "XR"
+  ],
+  "genres": [
+    "Spatial Commerce",
+    "Multiplayer"
+  ],
+  "hasThumbnail": false,
+  "role": "Senior Game Developer",
+  "highlights": [
+    {
+      "label": "90s → Near-Instant Load Time",
+      "text": "Engineered a custom occlusion culling pipeline alongside CPU and memory optimizations to stream dense 3D shops near-instantaneously."
+    },
+    {
+      "label": "Multi-User VR & Mobile Sync (Photon)",
+      "text": "Architected real-time avatar synchronization and shared social shopping interactions across VR headsets and mobile devices."
+    },
+    {
+      "label": "Live REST E-Commerce Integration",
+      "text": "Connected interactive 3D storefronts, live shopping carts, and real-time checkout directly to backend catalog and account APIs."
+    }
+  ]
+}

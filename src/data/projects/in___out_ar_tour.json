@@ -1,0 +1,38 @@
+{
+  "id": "In & Out AR Tour",
+  "name": "In & Out AR Tour",
+  "description": "An interactive 360° virtual mall and showroom application with spatial marker navigation, product hotspots, and an integrated shopping cart.",
+  "url": "https://www.youtube.com/embed/e3VO16OFZt0?autoplay=1",
+  "platforms": [
+    "VR",
+    "AR",
+    "Android",
+    "iOS"
+  ],
+  "tech": [
+    "Unity",
+    "AR / VR",
+    "360° Media",
+    "Gyroscope Controls"
+  ],
+  "genres": [
+    "Retail Tech",
+    "Showroom"
+  ],
+  "hasThumbnail": false,
+  "role": "Junior Unity Developer",
+  "highlights": [
+    {
+      "label": "Interactive 360° Spatial Showroom",
+      "text": "Built AR/3D virtual mall tours with marker-based room teleportation for exploring high-end furniture catalogs."
+    },
+    {
+      "label": "In-Scene Hotspots & Shopping Cart",
+      "text": "Implemented interactive product inspection overlays and a native shopping cart workflow directly inside the 360° view."
+    },
+    {
+      "label": "Gyroscopic Spatial Navigation",
+      "text": "Integrated mobile gyroscope orientation tracking and intuitive spatial HUD navigation for natural look-around control."
+    }
+  ]
+}

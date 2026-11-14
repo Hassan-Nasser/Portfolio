@@ -1,0 +1,38 @@
+{
+  "id": "Void Rift",
+  "name": "Void Rift",
+  "url": "https://www.youtube.com/embed/daMawZSQKQc?autoplay=1",
+  "description": "A real-time multiplayer Co-op and PvP MOBA built with server-authoritative Mirror networking, PlayFab backend services, and Zenject dependency injection.",
+  "platforms": [
+    "Android",
+    "iOS"
+  ],
+  "tech": [
+    "Unity",
+    "Mirror",
+    "PlayFab",
+    "Zenject (DI)",
+    "AI"
+  ],
+  "genres": [
+    "Multiplayer",
+    "MOBA",
+    "PvP / Co-op"
+  ],
+  "hasThumbnail": false,
+  "role": "Senior Game Developer",
+  "highlights": [
+    {
+      "label": "Authoritative Mirror & PlayFab Backend",
+      "text": "Engineered server-validated PvP/Co-op MOBA netcode, AI behaviors, and PlayFab live backend services using Mirror networking, tested in 4v4 matches."
+    },
+    {
+      "label": "Zenject Dependency Injection Architecture",
+      "text": "Structured decoupled gameplay, combat, and UI subsystems via Zenject DI for clean client-server separation and maintainability."
+    },
+    {
+      "label": "Live Inventory & Combat State Machines",
+      "text": "Built dynamic mid-match weapon/skill loadouts and modular combat state machines synchronizing ability execution across clients."
+    }
+  ]
+}

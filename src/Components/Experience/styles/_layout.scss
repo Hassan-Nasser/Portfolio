@@ -1,0 +1,61 @@
+.experience-section {
+    width: 100%;
+    padding: 0;
+    background: transparent;
+    border: none;
+    position: relative;
+    z-index: 1;
+}
+
+.experience-stage-card {
+    background: none !important;
+    border: none !important;
+    border-radius: 0 !important;
+    padding: 0 !important;
+    box-shadow: none !important;
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+    width: 100%;
+}
+
+.experience-timeline {
+    display: flex;
+    flex-direction: column;
+    gap: 1.85rem;
+    width: 100%;
+    margin-top: 1.5rem;
+    position: relative;
+    padding-left: 0;
+
+    @media (max-width: 768px) {
+        gap: 1.5rem;
+    }
+
+    @media (max-width: 576px) {
+        gap: 1.35rem;
+    }
+}
+
+.timeline-track {
+    display: block;
+    position: absolute;
+    left: 1.25rem;
+    transform: translateX(-50%);
+    top: 2.25rem;
+    bottom: 2.25rem;
+    width: 2px;
+    background: linear-gradient(180deg,
+            #38bdf8 0%,
+            rgba(56, 189, 248, 0.45) 50%,
+            rgba(56, 189, 248, 0.05) 100%);
+    box-shadow: 0 0 10px rgba(56, 189, 248, 0.35);
+    z-index: 1;
+
+    @media (max-width: 768px) {
+        left: 0.65rem;
+    }
+
+    @media (max-width: 576px) {
+        left: 0.45rem;
+    }
+}

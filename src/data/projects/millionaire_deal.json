@@ -1,0 +1,44 @@
+{
+  "id": "Millionaire Deal",
+  "name": "Millionaire Deal",
+  "description": "A commercial multiplayer collectible card game shipped on Google Play and App Store featuring real-time matchmaking, dynamic card animations, and a live virtual economy.",
+  "googlePlay": "https://play.google.com/store/apps/details?id=com.FrontTech.millionaire.deal",
+  "appStore": "https://apps.apple.com/us/app/millionaire-deal-card-game/id1613519723",
+  "url": "https://www.youtube.com/embed/CxQfIo3i0-c?autoplay=1",
+  "platforms": [
+    "Android",
+    "iOS"
+  ],
+  "tech": [
+    "Unity",
+    "Photon",
+    "Firebase",
+    "Addressables",
+    "IAP"
+  ],
+  "genres": [
+    "Multiplayer",
+    "Turn-Based",
+    "Collectible Cards"
+  ],
+  "hasThumbnail": false,
+  "role": "Senior Game Developer",
+  "highlights": [
+    {
+      "label": "<130 MB Total Download Footprint",
+      "text": "Optimized asset streaming and custom sprite memory management via Addressables for smooth gameplay on low-end mobile phones."
+    },
+    {
+      "label": "90 Collectible Cards & Live Economy",
+      "text": "Architected the content pipeline integrating 90 cards (50+ animated), 10 characters, custom VFX/SFX, virtual currency, and IAP."
+    },
+    {
+      "label": "Photon Netcode & Firebase Backend",
+      "text": "Engineered real-time ranked matchmaking alongside Firebase Cloud Functions powering card stores, pack drops, and player inventories."
+    },
+    {
+      "label": "Full-Cycle Team Leadership",
+      "text": "Directed development from prototype to global store launch, interviewing and mentoring developers while managing engineers and artists via Git workflows and Jira sprints."
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "Candy Match",
+  "name": "Candy Triple Match",
+  "description": "A pre-release 3D triple-matching puzzle game featuring volumetric grid detection, physics-driven matching interactions, and ScriptableObject booster presets.",
+  "url": "https://www.youtube.com/embed/HgvPXiKnpE4",
+  "platforms": [
+    "Android",
+    "iOS"
+  ],
+  "tech": [
+    "Unity",
+    "ScriptableObjects",
+    "3D Physics",
+    "Rendering Opt"
+  ],
+  "genres": [
+    "Puzzle",
+    "Match-3",
+    "Casual"
+  ],
+  "hasThumbnail": true,
+  "profile": "https://firebasestorage.googleapis.com/v0/b/hassan-portfolio-1.appspot.com/o/Candy%20Match.png?alt=media",
+  "role": "Senior Unity Developer",
+  "highlights": [
+    {
+      "label": "Volumetric 3D Grid Detection",
+      "text": "Implemented custom spatial detection and physics-based matching triggers inside a dynamic 3D play space."
+    },
+    {
+      "label": "Dense-Scene Mobile Optimization",
+      "text": "Tuned physics collision layers and rendering passes to maintain smooth performance in crowded, high-item puzzle levels."
+    },
+    {
+      "label": "ScriptableObject Power-Up System",
+      "text": "Architected modular, data-driven booster presets enabling rapid gameplay tuning and content expansion."
+    }
+  ]
+}

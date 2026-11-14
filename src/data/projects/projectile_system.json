@@ -1,0 +1,40 @@
+{
+  "id": "Projectile System",
+  "name": "Projectile System",
+  "description": "A modular Unity Editor toolkit for configuring complex 2D and 3D projectile mechanics with predictive multi-bounce trajectories and real-time Scene visualization.",
+  "url": "https://www.youtube.com/embed/jb5SGuEw7Ac?autoplay=1",
+  "platforms": [
+    "Unity Editor",
+    "PC",
+    "Android",
+    "iOS"
+  ],
+  "tech": [
+    "Unity",
+    "C#",
+    "Editor Tooling",
+    "Custom Inspector",
+    "2D/3D Physics"
+  ],
+  "genres": [
+    "SDK / Tool",
+    "Framework",
+    "Physics"
+  ],
+  "hasThumbnail": false,
+  "role": "Senior Unity Developer",
+  "highlights": [
+    {
+      "label": "Code-Free Designer Authoring",
+      "text": "Built a modular Unity SDK allowing designers to configure complex 2D/3D projectile behaviors directly without writing code."
+    },
+    {
+      "label": "Multi-Bounce Trajectory Solvers",
+      "text": "Derived real-time physics prediction equations modeling multi-surface bounces, gravity arcs, and collision variables."
+    },
+    {
+      "label": "Custom Editor Windows & Gizmos",
+      "text": "Programmed bespoke Unity Editor GUI windows and live trajectory visualizers to accelerate iteration during combat tuning."
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "Football Merge",
+  "name": "Football Merge",
+  "url": "https://www.youtube.com/embed/-nW5GzRaesQ",
+  "description": "A physics-heavy hypercasual multiplier game architected with zero-allocation pooling to simulate hundreds of concurrent Rigidbodies smoothly on mobile.",
+  "platforms": [
+    "Android",
+    "iOS"
+  ],
+  "tech": [
+    "Unity",
+    "Object Pooling",
+    "3D Physics",
+    "CPU Profiling"
+  ],
+  "genres": [
+    "Hyper-Casual",
+    "Physics"
+  ],
+  "hasThumbnail": true,
+  "profile": "https://firebasestorage.googleapis.com/v0/b/hassan-portfolio-1.appspot.com/o/Football%20Merge.png?alt=media",
+  "role": "Senior Game Developer",
+  "highlights": [
+    {
+      "label": "High-Throughput Physics Pooling",
+      "text": "Designed a zero-allocation object pool supporting hundreds of simultaneously active physics spheres without garbage-collection hitches."
+    },
+    {
+      "label": "Multiplier Gate & Merge Math",
+      "text": "Programmed deterministic collision gates and rapid exponential sphere spawning algorithms synced with visual merge feedback."
+    },
+    {
+      "label": "Mobile Thermal & CPU Tuning",
+      "text": "Optimized physics collision layer matrices and FixedUpdate timesteps to prevent mobile CPU throttling during peak chaos."
+    }
+  ]
+}

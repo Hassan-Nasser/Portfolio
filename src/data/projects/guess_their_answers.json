@@ -1,0 +1,37 @@
+{
+  "id": "Guess-Their-Answers",
+  "name": "Guess Their Answers",
+  "description": "A competitive hypercasual trivia title featuring fuzzy string answer validation, realistic AI opponents, and synchronized match state machines.",
+  "url": "https://www.youtube.com/embed/VuTS5h3Qqi0?autoplay=1",
+  "platforms": [
+    "Android",
+    "iOS"
+  ],
+  "tech": [
+    "Unity",
+    "Fuzzy Matching",
+    "AI Opponents",
+    "State Machine"
+  ],
+  "genres": [
+    "Trivia",
+    "Word",
+    "Casual"
+  ],
+  "hasThumbnail": false,
+  "role": "Senior Game Developer",
+  "highlights": [
+    {
+      "label": "Fuzzy String Answer Matching",
+      "text": "Developed tolerant text-parsing algorithms to score free-form player answers cleanly despite typos or phrasing variations."
+    },
+    {
+      "label": "Human-Like AI Opponents",
+      "text": "Simulated realistic opponent pacing with variable typing speeds, answer pauses, and dynamic decision timing."
+    },
+    {
+      "label": "Scalable Round State Machine",
+      "text": "Engineered a clean state-machine architecture orchestrating match phases, tie-breakers, and live scoreboards."
+    }
+  ]
+}

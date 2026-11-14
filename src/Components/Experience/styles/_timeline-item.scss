@@ -1,0 +1,200 @@
+.timeline-item {
+    width: 100%;
+    margin-bottom: 0;
+    position: relative;
+    z-index: 2;
+    transition: opacity 0.6s cubic-bezier(0.16, 1, 0.3, 1),
+        transform 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+
+    // Horizontal Telemetry Connector Line bridging Spine Track -> Card
+    &::before {
+        content: '';
+        position: absolute;
+        left: 1.25rem;
+        top: 2.25rem;
+        width: 2.25rem;
+        height: 2px;
+        background: linear-gradient(90deg, #38bdf8 0%, rgba(56, 189, 248, 0.45) 100%);
+        box-shadow: 0 0 8px rgba(56, 189, 248, 0.35);
+        z-index: 3;
+        transition: background 0.3s ease, box-shadow 0.3s ease;
+
+        @media (max-width: 768px) {
+            left: 0.65rem;
+            width: 1.2rem;
+        }
+
+        @media (max-width: 576px) {
+            left: 0.45rem;
+            width: 0.85rem;
+            top: 1.85rem;
+        }
+    }
+
+    // Glowing Diamond Node on the Timeline Spine
+    .timeline-marker {
+        display: block;
+        position: absolute;
+        left: 1.25rem;
+        top: 2.25rem;
+        transform: translate(-50%, -50%) rotate(45deg);
+        width: 12px;
+        height: 12px;
+        background: #020617;
+        border: 2px solid #38bdf8;
+        box-shadow: 0 0 12px rgba(56, 189, 248, 0.8), inset 0 0 6px rgba(56, 189, 248, 0.4);
+        z-index: 5;
+        transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1),
+            background 0.3s ease,
+            box-shadow 0.3s ease,
+            border-color 0.3s ease;
+
+        &::after {
+            content: '';
+            position: absolute;
+            inset: 2px;
+            background: #38bdf8;
+            box-shadow: 0 0 6px rgba(56, 189, 248, 0.8);
+            transition: background 0.3s ease;
+        }
+
+        @media (max-width: 768px) {
+            left: 0.65rem;
+            width: 10px;
+            height: 10px;
+        }
+
+        @media (max-width: 576px) {
+            left: 0.45rem;
+            top: 1.85rem;
+            width: 9px;
+            height: 9px;
+        }
+    }
+
+    &:hover {
+        z-index: 10;
+
+        &::before {
+            background: #7dd3fc;
+            box-shadow: 0 0 12px rgba(56, 189, 248, 0.85);
+        }
+
+        .timeline-marker {
+            transform: translate(-50%, -50%) rotate(45deg) scale(1.25);
+            border-color: #ffffff;
+            box-shadow: 0 0 20px rgba(56, 189, 248, 1);
+
+            &::after {
+                background: #ffffff;
+            }
+        }
+    }
+
+    .timeline-card {
+        margin-left: 3.5rem;
+        width: calc(100% - 3.5rem);
+        padding: 1.65rem 2rem;
+        background: linear-gradient(135deg, rgba(10, 18, 38, 0.88) 0%, rgba(7, 13, 27, 0.94) 100%);
+        backdrop-filter: blur(18px);
+        -webkit-backdrop-filter: blur(18px);
+        border: 1px solid rgba(56, 189, 248, 0.25);
+        border-radius: 0;
+        clip-path: polygon(
+            0 16px,
+            16px 0,
+            100% 0,
+            100% calc(100% - 16px),
+            calc(100% - 16px) 100%,
+            0 100%
+        );
+        box-shadow:
+            0 20px 45px -10px rgba(0, 0, 0, 0.72),
+            inset 0 1px 0 rgba(255, 255, 255, 0.12);
+        box-sizing: border-box;
+        position: relative;
+        text-align: left;
+        display: flex;
+        flex-direction: column;
+        transition: opacity 0.6s cubic-bezier(0.16, 1, 0.3, 1),
+            transform 0.4s cubic-bezier(0.16, 1, 0.3, 1),
+            border-color 0.3s ease,
+            box-shadow 0.35s ease;
+
+        // Angled Tactical Accent Bar at Top-Left Chamfer
+        &::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 16px;
+            width: 48px;
+            height: 2.5px;
+            background: #38bdf8;
+            box-shadow: 0 0 12px rgba(56, 189, 248, 0.75);
+            pointer-events: none;
+            z-index: 2;
+        }
+
+        // Subtle Bottom-Right Corner Telemetry Tick
+        &::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            right: 16px;
+            width: 28px;
+            height: 2px;
+            background: linear-gradient(90deg, transparent, rgba(56, 189, 248, 0.55));
+            pointer-events: none;
+            z-index: 2;
+        }
+
+        &:hover {
+            border-color: rgba(56, 189, 248, 0.52);
+            box-shadow:
+                0 25px 55px -10px rgba(0, 0, 0, 0.82),
+                0 0 24px rgba(56, 189, 248, 0.14),
+                inset 0 1px 0 rgba(255, 255, 255, 0.18);
+        }
+
+        @media (max-width: 991px) {
+            padding: 1.35rem 1.25rem;
+        }
+
+        @media (max-width: 768px) {
+            margin-left: 1.85rem;
+            width: calc(100% - 1.85rem);
+            padding: 1.25rem 1rem;
+        }
+
+        @media (max-width: 576px) {
+            margin-left: 1.3rem;
+            width: calc(100% - 1.3rem);
+            padding: 1.05rem 0.85rem;
+            clip-path: polygon(
+                0 12px,
+                12px 0,
+                100% 0,
+                100% calc(100% - 12px),
+                calc(100% - 12px) 100%,
+                0 100%
+            );
+        }
+    }
+
+    &.reveal-hidden {
+        opacity: 0.001;
+        transform: translateY(24px);
+        pointer-events: none;
+    }
+
+    &.revealed {
+        opacity: 1;
+        transform: translateY(0);
+
+        .timeline-card {
+            opacity: 1;
+            transform: translateY(0);
+            pointer-events: auto;
+        }
+    }
+}
